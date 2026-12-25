@@ -1,0 +1,10 @@
+services:
+  homeplanner:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    network_mode: host
+    environment:
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - LOCAL_VLM_API_URL=${LOCAL_VLM_API_URL:-http://localhost:8082}
+    restart: always
