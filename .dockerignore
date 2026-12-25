@@ -1,0 +1,39 @@
+# Python virtualenv and model files (huge, not needed in container)
+test_venv/
+venv/
+.venv/
+
+# Floorplan service (runs natively, not in Docker)
+floorplan_service/
+
+# Project files not needed in build
+plano de la casa 1718.pdf
+*.pdf
+
+# Git
+.git/
+.gitignore
+
+# Docker
+docker-compose.yml
+.dockerignore
+Dockerfile
+.env
+
+# Node
+node_modules/
+.next/
+out/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Misc
+terminal-output.txt
+*.log
